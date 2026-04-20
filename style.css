@@ -1,0 +1,131 @@
+/* style.css */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+.container{
+    width:90%;
+    max-width:700px;
+    background:rgba(255,255,255,0.08);
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 0 25px rgba(0,0,0,0.4);
+    text-align:center;
+}
+
+h1{
+    font-size:2.5rem;
+    color:#00ffd5;
+}
+
+.subtitle{
+    margin-top:8px;
+    color:#ccc;
+    margin-bottom:25px;
+}
+
+.score-board{
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.score-box{
+    flex:1;
+    background:#1e293b;
+    padding:18px;
+    border-radius:15px;
+}
+
+.score-box h2{
+    margin-bottom:10px;
+}
+
+.score-box span{
+    font-size:2rem;
+    font-weight:bold;
+    color:#00ffd5;
+}
+
+.choices{
+    display:flex;
+    gap:15px;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-bottom:25px;
+}
+
+.choices button{
+    padding:15px 22px;
+    border:none;
+    border-radius:12px;
+    font-size:1rem;
+    cursor:pointer;
+    background:#00ffd5;
+    color:black;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.choices button:hover{
+    transform:scale(1.08);
+}
+
+.battle-box{
+    background:#111827;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:25px;
+}
+
+.battle-box p{
+    margin:10px 0;
+    font-size:1.1rem;
+}
+
+#result{
+    margin-top:15px;
+    color:#ffd700;
+}
+
+.reset-btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#ff4d4d;
+    color:white;
+    font-size:1rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.reset-btn:hover{
+    transform:scale(1.03);
+}
+
+@media(max-width:600px){
+    .score-board{
+        flex-direction:column;
+    }
+
+    .choices{
+        flex-direction:column;
+    }
+}
